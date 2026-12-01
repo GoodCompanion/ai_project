@@ -58,4 +58,4 @@ services:
 volumes: # Именованные Docker volumes.
   sonarqube_data: # База данных анализа, индексы и прочие рабочие данные.
   sonarqube_extensions: # Установленные плагины SonarQube.
-  sonarqube_logs: # Логи SonarQube.stopped # Автоматически перезапускать контейнер при сбое.
+  sonarqube_logs: # Логи SonarQube.
